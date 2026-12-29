@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Sliding Window
 - [Minimum Size Subarray Sum](./LeetCode/Medium/Minimum%20Size%20Subarray%20Sum) - *Medium*
+
+## Binary Search
+- [Peak Index in a Mountain Array](./LeetCode/Medium/Peak%20Index%20in%20a%20Mountain%20Array) - *Medium*

@@ -10,4 +10,5 @@ All solved problems organized by pattern/category.
 - [Minimum Size Subarray Sum](./LeetCode/Medium/Minimum%20Size%20Subarray%20Sum) - *Medium*
 
 ## Binary Search
+- [Sqrt(x)](./LeetCode/Easy/Sqrtx) - *Easy*
 - [Peak Index in a Mountain Array](./LeetCode/Medium/Peak%20Index%20in%20a%20Mountain%20Array) - *Medium*

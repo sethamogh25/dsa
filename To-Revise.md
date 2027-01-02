@@ -8,3 +8,4 @@ Check these off as you review them!
 - [ ] **Sqrt(x)** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Sqrtx)
 - [ ] **Linked List Cycle** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Linked%20List%20Cycle)
 - [ ] **Linked List Cycle II** (LeetCode - Medium) | [View Solution](./LeetCode/Medium/Linked%20List%20Cycle%20II)
+- [ ] **Middle of the Linked List** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Middle%20of%20the%20Linked%20List)

@@ -10,3 +10,4 @@ Check these off as you review them!
 - [ ] **Linked List Cycle II** (LeetCode - Medium) | [View Solution](./LeetCode/Medium/Linked%20List%20Cycle%20II)
 - [ ] **Middle of the Linked List** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Middle%20of%20the%20Linked%20List)
 - [ ] **Find the Duplicate Number** (LeetCode - Medium) | [View Solution](./LeetCode/Medium/Find%20the%20Duplicate%20Number)
+- [ ] **Happy Number** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Happy%20Number)

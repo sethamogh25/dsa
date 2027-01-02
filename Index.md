@@ -12,3 +12,6 @@ All solved problems organized by pattern/category.
 ## Binary Search
 - [Sqrt(x)](./LeetCode/Easy/Sqrtx) - *Easy*
 - [Peak Index in a Mountain Array](./LeetCode/Medium/Peak%20Index%20in%20a%20Mountain%20Array) - *Medium*
+
+## Linked List
+- [Linked List Cycle](./LeetCode/Easy/Linked%20List%20Cycle) - *Easy*
